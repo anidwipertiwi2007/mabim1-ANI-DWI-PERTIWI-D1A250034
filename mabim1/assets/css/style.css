@@ -1,0 +1,43 @@
+* {
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body {
+            margin: 0;
+            height: 100vh;
+            background: gray;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .login-class {
+            background-color: rgb(158, 71, 71);
+            padding: 30px;
+            width: 350px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        .judul-login {
+            color: rgb(0, 0, 0);
+        }
+        label {
+            font-size: 14px;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px
+        }
+        .login-button {
+            width: 100%;
+            padding: 10px;
+            background: white;
+            color: black;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .login-button hover {
+            color: rgb(0, 0, 0);
+        }
